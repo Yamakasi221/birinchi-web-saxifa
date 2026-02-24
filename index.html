@@ -1,0 +1,57 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Sayidov Ibrohim</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #FFD700; /* Sariq rang */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .name {
+            position: absolute;
+            top: 30%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 40px;
+            color: black;
+            font-weight: bold;
+        }
+
+        .welcome {
+            position: absolute;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.5);
+            font-size: 50px;
+            color: black;
+            opacity: 0;
+            font-weight: bold;
+            transition: all 1s ease;
+        }
+
+        .welcome.show {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="name">Sayidov Ibrohim</div>
+    <div class="welcome" id="welcomeText">
+        Web Saxifamizga Xush kelibsiz !!!
+    </div>
+
+    <script>
+        setTimeout(function() {
+            document.getElementById("welcomeText").classList.add("show");
+        }, 2000); // 2 sekund
+    </script>
+
+</body>
+</html>
